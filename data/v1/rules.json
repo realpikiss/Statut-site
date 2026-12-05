@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "verified_on": "2026-11-21",
-  "verification_report": "docs/verification-regles-2026-11-20.md",
+  "version": 3,
+  "verified_on": "2026-12-03",
+  "verification_report": "docs/SCENARIOS.md",
   "deadlines": {
     "study_permit_extension_min_days": {
       "value": 30,
@@ -33,6 +33,27 @@
       "value": 6,
       "source": "https://laws.gnb.ca/en/showfulldoc/cr/84-20",
       "note": "Règlement 84-20, art. 2 (c) : étudiant à temps plein dans un EED du N.-B., permis d'études d'au moins six mois consécutifs, domicile au N.-B. Travailleurs : aucune règle confirmée, l'app ne calcule rien et renvoie au lien officiel."
+    },
+    "caq_renewal_lead_days": {
+      "value": 90,
+      "source": "https://www.quebec.ca/education/etudier-quebec/renouveler-autorisations",
+      "kind": "conseil",
+      "note": "« Il est fortement recommandé de présenter votre demande au moins trois mois avant la date d'expiration de votre CAQ pour études et permis d'études. » Le CAQ vient avant le nouveau permis d'études."
+    },
+    "ramq_worker_min_months": {
+      "value": 6,
+      "source": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "note": "« Holder of an eligible work permit valid for more than 6 months »"
+    },
+    "ramq_waiting_months": {
+      "value": 3,
+      "source": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/know-eligibility-conditions",
+      "note": "« your coverage usually begins after a maximum of 3 months » (information, pas de calcul)."
+    },
+    "ohip_worker_min_months": {
+      "value": 6,
+      "source": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "note": "« valid work permit and are working full-time in Ontario, for an Ontario employer, for at least 6 months ». Le permis d'études n'est pas dans la liste des statuts admissibles."
     }
   },
   "rules_without_value": {
@@ -47,6 +68,26 @@
     "sin_apply": {
       "source": "https://www.canada.ca/fr/emploi-developpement-social/services/numero-assurance-sociale/demande.html",
       "note": "Lien « Demander ton NAS » de la carte « À faire en arrivant » (ArrivalTodo.swift). Suivi par la veille."
+    },
+    "pgwp_not_renewable": {
+      "source": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=676&top=29",
+      "note": "« Can I renew my post-graduation work permit? No. » Prolongation seulement si le PGWP a été limité par le passeport."
+    },
+    "visa_max_passport": {
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/visitors/three-types-visas.html",
+      "note": "Visa à entrées multiples : « up to 10 years or the expiry date of either the travel document or biometrics », le premier des deux."
+    },
+    "visa_needed_to_return": {
+      "source": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1308&top=15",
+      "note": "« If your visitor visa or eTA is expired, you must apply for and receive a new one before you leave. »"
+    },
+    "caq_before_permit": {
+      "source": "https://www.quebec.ca/education/etudier-quebec/renouveler-autorisations",
+      "note": "Nouveau CAQ si les études dépassent sa date de fin, au changement de niveau ou (souvent) d'établissement ; puis nouveau permis d'études."
+    },
+    "pal_change_school_level": {
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html",
+      "note": "Pas de nouvelle LAP pour une prolongation au même DLI et au même niveau ; nouvelle LAP au changement d'établissement ou de niveau. Québec : le CAQ remplace la LAP."
     }
   },
   "product_thresholds": {
@@ -80,5 +121,22 @@
     "YT": "https://yukon.ca/en/health-and-wellness/care-services/apply-health-care-card",
     "NT": "https://www.hss.gov.nt.ca/en/services/nwt-health-care-plan",
     "NU": "https://www.gov.nu.ca/en/health/about-nunavut-health-care-plan"
+  },
+  "ramq_agreement_countries": {
+    "source": "https://www.ramq.gouv.qc.ca/en/citizens/absence-quebec/working-studying-taking-residence-outside-quebec-agreements-other-countries",
+    "note": "Étudiants couverts par la RAMQ seulement s'ils viennent d'un de ces 11 pays.",
+    "countries": [
+      "BE",
+      "DK",
+      "FI",
+      "FR",
+      "GR",
+      "LU",
+      "NO",
+      "PT",
+      "RO",
+      "RS",
+      "SE"
+    ]
   }
 }

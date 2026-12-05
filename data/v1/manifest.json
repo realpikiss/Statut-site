@@ -2,9 +2,9 @@
   "format": 1,
   "files": {
     "rules.json": {
-      "sha256": "6fab1a999dd031dad1b6022bf782ad4ff0858916c7680e331fd479043cfbcd10",
-      "version": 2,
-      "verified_on": "2026-11-21"
+      "sha256": "e2c0bfec5d7090df66c32faddd86b7f3e6e27ca6730f0d144b76238f652a9e13",
+      "version": 3,
+      "verified_on": "2026-12-03"
     },
     "countries.json": {
       "sha256": "a9c6c945e2f7816cef7919292f04fc3309d5c262e5d4619ccbf355e9eb7ea30b",
