@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Statut — Ne rate plus jamais l'expiration de ton permis</title>
-<meta name="description" content="App iPhone gratuite pour les étudiants et travailleurs étrangers au Canada : Statut suit ton permis, ton PGWP, ton passeport et ton NAS, te prévient à temps et te dit quoi faire. En français, sans compte.">
+<title>Statut — Les dates de tes documents d'immigration, au même endroit</title>
+<meta name="description" content="App iPhone gratuite pour les étudiants et travailleurs étrangers au Canada : Statut suit les dates importantes de ton permis, de ton PGWP, de ton passeport et de ton NAS, et te dit quoi faire, avant quand. En français, sans compte.">
 <meta name="theme-color" content="#0E6E5C">
-<meta property="og:title" content="Statut — Ne rate plus jamais l'expiration de ton permis">
+<meta property="og:title" content="Statut — Les dates de tes documents d'immigration, au même endroit">
 <meta property="og:description" content="Gratuit, en français, sans compte. Tes dates restent sur ton iPhone.">
 <style>
   :root{
@@ -131,6 +131,18 @@
   .fine{font-size:13px;color:var(--on-dark2);text-align:center;margin:4px 0 0}
   .fine a{color:var(--on-dark2)}
 
+  /* Avant / après la publication : le bloc « live » apparaît quand APP_STORE_URL est renseigné */
+  .live-only{display:none}
+  body.live .live-only{display:block}
+  body.live .pre-only{display:none}
+
+  .final .live-only .btn{max-width:360px}
+
+  /* Contact */
+  .contact{text-align:center}
+  .contact .sub{margin:0 auto 24px}
+  .contact .btn{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+
   footer{padding:36px 0 48px;font-size:13px;color:var(--muted);text-align:center}
 </style>
 </head>
@@ -142,7 +154,7 @@
       <span class="logo" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3.5" fill="#fff"/><path d="M8.5 12.2l2.4 2.4 4.6-5" stroke="#0E6E5C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       Statut
     </a>
-    <a class="btn small js-cta" href="#essayer">Essayer gratuitement</a>
+    <a class="btn small js-cta" href="#essayer">Être prévenu·e du lancement</a>
   </div>
 </header>
 
@@ -151,9 +163,9 @@
   <div class="hero">
     <div>
       <p class="eyebrow">Pour les étudiants et travailleurs étrangers au Canada</p>
-      <h1>Ne rate plus jamais l'expiration de ton permis.</h1>
-      <p class="lead">Statut suit ton permis d'études, ton PGWP, ton passeport et ton NAS. Il te prévient à temps et te dit quoi faire, dans le bon ordre.</p>
-      <a class="btn accent js-cta" href="#essayer">Essayer Statut gratuitement</a>
+      <h1>Toutes tes dates d'immigration, au même endroit.</h1>
+      <p class="lead">Garder ton statut temporaire au Canada, c'est l'essentiel. Mais les dates sont difficiles à retenir, et s'organiser peut sembler lourd. Statut suit les dates importantes de tes documents d'immigration et te dit quoi faire, avant quand.</p>
+      <a class="btn accent js-cta" href="#essayer">Être prévenu·e du lancement</a>
       <ul class="checks"><li>Gratuit</li><li>En français</li><li>Sans compte</li><li>Tes dates restent sur ton iPhone</li></ul>
     </div>
 
@@ -196,18 +208,20 @@
     <div class="grid c3">
       <div class="card"><span class="step">01</span><h3>Scanne ton permis</h3><p>La date est lue sur ton iPhone et tu la confirmes. La photo n'est ni envoyée ni gardée.</p></div>
       <div class="card"><span class="step">02</span><h3>Reçois tes rappels</h3><p>À J-120, J-90, J-30 et J-7, même si tu n'ouvres jamais l'app. En mode discret si tu veux.</p></div>
-      <div class="card"><span class="step">03</span><h3>Suis les étapes</h3><p>Tout juste arrivé : quoi demander en premier (NAS, assurance maladie). Au renouvellement : ta demande pas à pas, puis le NAS, le visa et l'assurance après ton nouveau permis.</p></div>
+      <div class="card"><span class="step">03</span><h3>Suis les étapes</h3><p>Tout juste arrivé : quoi demander en premier (NAS, assurance maladie). Au renouvellement : ta demande pas à pas, puis la réponse, le nouveau permis, le NAS, le visa et l'assurance.</p></div>
     </div>
   </section>
 
   <section aria-labelledby="regles">
     <h2 id="regles">Ce que beaucoup découvrent trop tard.</h2>
-    <p class="sub">Quatre règles officielles que Statut applique pour toi. Chacune est liée à sa source et vérifiée chaque mois.</p>
+    <p class="sub">Six règles officielles que Statut applique pour toi. Chacune est liée à sa source et vérifiée chaque mois.</p>
     <div class="grid c2">
       <div class="card rule"><span class="tag">JOUR J</span><h3>La limite n'est pas minuit : c'est 23 h 59 UTC.</h3><p>Soit 19 h 59 à Moncton en hiver. Statut l'affiche à l'heure de ton téléphone.</p></div>
       <div class="card rule"><span class="tag">FIN D'ÉTUDES</span><h3>Ton permis expire 90 jours après la fin de ton programme.</h3><p>Même si la date imprimée est plus tard.</p></div>
       <div class="card rule"><span class="tag">PASSEPORT</span><h3>Ton permis ne peut pas dépasser ton passeport.</h3><p>Statut te prévient 12 mois avant, et te donne la fiche de ton ambassade.</p></div>
       <div class="card rule"><span class="tag">NAS · 9</span><h3>Ton NAS temporaire suit la date de ton permis.</h3><p>Nouveau permis reçu = mise à jour du NAS auprès de Service Canada.</p></div>
+      <div class="card rule"><span class="tag">PGWP</span><h3>Deux limites à suivre, pas une.</h3><p>Statut les calcule à partir de ta lettre de fin d'études, puis te montre les options officielles quand ton PGWP approche de sa fin.</p></div>
+      <div class="card rule"><span class="tag">PROVINCE</span><h3>L'assurance-maladie et le CAQ dépendent d'où tu vis.</h3><p>Nouveau-Brunswick, Québec (avec le CAQ avant le permis) ou Ontario : Statut adapte les étapes.</p></div>
     </div>
     <div class="crisis" aria-label="Écrans toujours disponibles">
       <span>Demande envoyée : statut maintenu</span><span>Permis expiré : restauration</span><span>Demande refusée : quoi faire</span>
@@ -234,35 +248,52 @@
   </section>
 
   <section id="essayer" class="final" aria-labelledby="final">
-    <h2 id="final">Ton prochain permis, sans stress.</h2>
-    <p class="sub">Statut est en test sur iPhone. Laisse ton courriel : on t'envoie le lien d'installation.</p>
-    <form id="beta" novalidate>
-      <label for="email" class="sr" style="position:absolute;left:-9999px">Ton courriel</label>
-      <input id="email" name="email" type="email" autocomplete="email" placeholder="ton@courriel.com" required>
-      <input name="site" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-      <div class="seg" role="radiogroup" aria-label="Ton téléphone">
-        <label><input type="radio" name="telephone" value="iphone" checked> iPhone</label>
-        <label><input type="radio" name="telephone" value="android"> Android</label>
-      </div>
-      <button class="btn" type="submit">Recevoir le lien</button>
-      <p id="msg" class="msg" role="status" aria-live="polite"></p>
-      <p class="fine">Ton courriel sert seulement à t'envoyer le lien et l'annonce du lancement. <a href="confidentialite.html">Confidentialité</a></p>
-    </form>
+    <div class="pre-only">
+      <h2 id="final">Bientôt sur l'App Store.</h2>
+      <p class="sub">Statut a été envoyé à Apple pour vérification. Laisse ton courriel : on t'envoie le lien dès qu'il est disponible.</p>
+      <form id="beta" novalidate>
+        <label for="email" class="sr" style="position:absolute;left:-9999px">Ton courriel</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="ton@courriel.com" required>
+        <input name="site" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+        <div class="seg" role="radiogroup" aria-label="Ton téléphone">
+          <label><input type="radio" name="telephone" value="iphone" checked> iPhone</label>
+          <label><input type="radio" name="telephone" value="android"> Android</label>
+        </div>
+        <button class="btn" type="submit">Recevoir le lien</button>
+        <p id="msg" class="msg" role="status" aria-live="polite"></p>
+        <p class="fine">Ton courriel sert seulement à t'envoyer le lien et l'annonce du lancement. <a href="confidentialite.html">Confidentialité</a></p>
+      </form>
+    </div>
+    <div class="live-only">
+      <h2>Télécharge Statut.</h2>
+      <p class="sub">Gratuit, en français et en anglais, sans compte. Tes dates restent sur ton iPhone.</p>
+      <a class="btn js-cta" href="#essayer">Télécharger sur l'App Store</a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-titre">
+    <h2 id="contact-titre">Une suggestion ? Un problème ?</h2>
+    <p class="sub">Une date qui te semble fausse, une étape manquante, une idée : écris-nous. Chaque erreur de règle est corrigée avec sa source.</p>
+    <a class="btn" href="mailto:statut.app@icloud.com?subject=Statut%20%E2%80%94%20suggestion%20ou%20probl%C3%A8me">Nous contacter</a>
   </section>
 </main>
 
-<footer class="wrap">Statut est une app indépendante, non affiliée à IRCC ni au gouvernement du Canada. Outil d'organisation, pas un avis juridique. · <a href="confidentialite.html">Confidentialité</a></footer>
+<footer class="wrap">Statut est une app indépendante, non affiliée à IRCC ni au gouvernement du Canada. Outil d'organisation, pas un avis juridique. · <a href="confidentialite.html">Confidentialité</a> · <a href="mailto:statut.app@icloud.com">Nous contacter</a></footer>
 
 <script>
-  // Lien public TestFlight : dès qu'il est actif, tous les boutons y mènent directement (aucun formulaire).
-  var TESTFLIGHT_URL = "";
+  // Lien App Store (https://apps.apple.com/...) : à renseigner dès que l'app est publiée.
+  // Vide = l'app est en vérification chez Apple : les boutons mènent à l'inscription par courriel.
+  var APP_STORE_URL = "";
   // URL de l'application Web Google Apps Script (tools/liste-attente.gs), finit par /exec.
   // Vide = mode démo : rien n'est envoyé.
   var FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxFkfht-TBLVW7N2Uyw7391i4Mgf0VjypRvnnwS0b1a9f8OWB96QwXerGV40yGtLJlQ/exec";
   var ENDPOINT_OK = /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(FORM_ENDPOINT);
 
-  if (/^https:\/\/testflight\.apple\.com\//.test(TESTFLIGHT_URL)) {
-    document.querySelectorAll('.js-cta').forEach(function (a) { a.href = TESTFLIGHT_URL; a.rel = 'noopener'; });
+  if (/^https:\/\/apps\.apple\.com\//.test(APP_STORE_URL)) {
+    document.body.classList.add('live');
+    document.querySelectorAll('.js-cta').forEach(function (a) {
+      a.href = APP_STORE_URL; a.rel = 'noopener'; a.textContent = "Télécharger sur l'App Store";
+    });
   }
 
   var form = document.getElementById('beta'), msg = document.getElementById('msg');
